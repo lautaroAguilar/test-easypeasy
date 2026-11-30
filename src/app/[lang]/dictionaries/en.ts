@@ -1,0 +1,191 @@
+import type { Dictionary } from "./es";
+
+const en: Dictionary = {
+  meta: {
+    title: "Two feverish weeks on Wall Street",
+    description:
+      "What happened in the US stock market between November 12 and 27, 2026, explained for anyone: Nvidia's CEO resigns and returns, the slide and the rebound.",
+  },
+  langSwitch: { label: "Language", es: "Español", en: "English" },
+  author: {
+    bio: "Web developer and UI/UX designer. I researched and built this analysis with Claude.",
+    link: "View LinkedIn profile",
+    asideLabel: "About the author",
+  },
+  tags: [
+    "Wall Street",
+    "Nvidia",
+    "Artificial intelligence",
+    "Explained simply",
+  ],
+  tagsLabel: "Topics",
+  title: "Two feverish weeks on Wall Street",
+  subtitle:
+    "What happened to US stocks between November 12 and 27, 2026, told for people who have never invested.",
+  byline: {
+    follow: "Follow",
+    readTime: "min read",
+    published: "November 30, 2026",
+  },
+  actions: {
+    label: "Article actions",
+    ask: "Ask the analysis",
+    share: "Share",
+    copied: "Link copied",
+  },
+  intro: {
+    label: "Introduction",
+    lede: "Between November 12 and 20, the US stock market lost almost 9%. Over the next four trading days it won back more than half of that. Nearly all of it revolved around one company: Nvidia, the maker of the chips that power artificial intelligence.",
+    howTo:
+      "To follow the story, we'll use a chart that works like a patient's temperature chart. The white line is the normal temperature: each index's level on November 12. Anything below it is money lost since that day.",
+    caption:
+      "How far each index moved from its November 12 level. Hover or use the arrow keys to see each day.",
+  },
+  series: {
+    nas: "The most tech-heavy.",
+    sp: "The 500 largest companies: the overall thermometer.",
+    dow: "30 traditional giants.",
+  },
+  chart: {
+    title: "Change in each index since November 12, in percent",
+    desc: "All three indexes fall until November 20 (Nasdaq −10.8%, S&P 500 −9.0%, Dow −7.9%), rebound on the 23rd and close on the 27th at Nasdaq −4.9%, S&P 500 −3.9% and Dow −2.9%. Use the arrow keys to step through the days.",
+    baseline: "November 12 level",
+    axis: "November 2026, trading days only",
+    halfDay: "half day",
+    start: "starting point",
+    miniCaption: "The shaded stretch marks the days of this moment.",
+  },
+  moment: { why: "Why it matters.", sources: "Sources", ask: "Ask about this" },
+  moments: {
+    prologo: {
+      title: "The day the face of AI resigned",
+      date: "Thursday, November 12",
+      what: "Jensen Huang, Nvidia's co-founder and CEO for 33 years, resigned after an internal investigation into his personal conduct. Chief financial officer Colette Kress took over as interim CEO.",
+      extra:
+        "The stock fell as much as 14% during the day and ended up recovering half of that drop.",
+      why: "Nvidia makes the chips behind almost all of AI and is one of the largest companies on the market. A 1% move in Nvidia shifts the S&P 500 more than almost any other stock.",
+      sources: ["Nvidia SEC 8-K (Nov 11)", "AP via La Nación (Nov 12)"],
+      question: "Why did Jensen Huang's resignation affect the whole market?",
+    },
+    inflacion: {
+      title: "A green week hiding bad news",
+      date: "Friday, November 13",
+      what: "The S&P 500 closed its first positive week since October (+2.5%), but on Friday wholesale prices (PPI) came in 6.5% higher than a year earlier, the biggest jump since November 2022.",
+      extra: null,
+      why: "Higher inflation means the Federal Reserve will probably raise interest rates, which makes the borrowing used to build AI data centers more expensive.",
+      sources: ["AP via La Nación (Nov 13)", "AFP via BSS (Nov 13)", "IBTimes"],
+      question: "Why do rising wholesale prices worry the stock market?",
+    },
+    caida: {
+      title: "Good numbers, gloomy faces",
+      date: "Monday, November 16, to Thursday, November 19",
+      what: "Six straight down days, the longest losing streak since 2024. On the 17th, Nvidia reported record results and raised its outlook, but the stock still ended lower. The board said it would not bring Huang back. On the 18th, the Fed's meeting minutes showed almost all members expect a rate hike in December (markets put the odds near 95%). On the 19th, Anthropic (the company that makes Claude) went public in the largest IPO in history: priced at $83, it opened at $111.50 and closed at $97.17. Even so, the Dow lost 1,101 points that day and more than 90% of S&P 500 stocks fell.",
+      extra: null,
+      why: "It shows the problem wasn't company earnings, but doubt about how much longer the AI boom can last while interest rates rise.",
+      sources: [
+        "AP via La Nación (Nov 16–19)",
+        "AP via Advisor.ca (Fed minutes)",
+        "NPR / TechRepublic / Neoteo (Anthropic IPO)",
+        "SCMP / NPR (Nvidia board)",
+      ],
+      question: "Why did Nvidia fall if its results were good?",
+    },
+    fondo: {
+      title: "A black Friday before Black Friday",
+      date: "Friday, November 20",
+      what: "The S&P 500 fell 3.7% and the Nasdaq 5.3%. It was the seventh straight decline. The S&P entered a “correction” (more than 10% below its October 6 record) and the Nasdaq turned negative for the year.",
+      extra: null,
+      why: "It was the S&P's worst week in more than 18 months (−8.6%), and the Nasdaq's (−10%) came close to being its worst since March 2020.",
+      sources: ["AP (Yakima Herald, Times Free Press, NPR Illinois)"],
+      question: "What does it mean that the S&P 500 entered a correction?",
+    },
+    rebote: {
+      title: "Huang is back, and so is the market",
+      date: "Monday, November 23",
+      what: "Nvidia's board unanimously reinstated Jensen Huang as CEO. The S&P 500 rose 4.7% and the Nasdaq 6.5% in a single day, ending the seven-day losing streak.",
+      extra: null,
+      why: "It shows how much the entire market now depends on a single company, and on a single person.",
+      sources: ["Nvidia SEC 8-K (Nov 22–23)", "AP via La Nación (Nov 23)"],
+      question: "Why did the market jump so much when Huang returned?",
+    },
+    cierre: {
+      title: "Ups, downs and a half-happy ending",
+      date: "Tuesday, November 24, to Friday, November 27",
+      what: "On Tuesday and Wednesday tech stocks fell again and Anthropic slipped below its IPO price. On Wednesday the S&P was down as much as 3.2% during the day on an inflation report and the threat of new tariffs, but it recovered almost all of it. After the holiday, Black Friday (a half day) closed up 1.6%. It was the market's best week in more than a year.",
+      extra: null,
+      why: "More than half of the drop was recovered, but the S&P is still almost 4% below where it was on November 12.",
+      sources: [
+        "AP via La Nación (Nov 24, 25 and 27)",
+        "N Global News (Nov 27)",
+      ],
+      question: "How did the two weeks end for each index?",
+    },
+  },
+  outcome: {
+    title: "How it ended",
+    lead: "The rebound wasn't enough. All four indexes closed on November 27 below where they were on the 12th, and the more tech an index holds, the more it swung in both directions.",
+    tableCaption: "Percent change for each index over the period",
+    cols: {
+      index: "Index",
+      drop: "Drop to the 20th",
+      rebound: "Rebound from the 20th",
+      total: "Net change",
+    },
+    rows: {
+      nas: "The most tech-heavy",
+      sp: "The overall thermometer",
+      dow: "30 traditional giants",
+      rut: "Smaller companies",
+    },
+    lesson:
+      "The takeaway: Nvidia reported record results and its stock fell anyway. The market wasn't reacting to company numbers, but to confidence in the AI boom and to the chance that the Federal Reserve raises interest rates, which currently sit between 3.75% and 4%.",
+    daily: "See the daily closes",
+    dayCol: "Day",
+    holiday: "The market was closed on Thursday the 26th for Thanksgiving.",
+  },
+  method: {
+    title: "Where the data comes from",
+    body: "The closing prices are the ones Associated Press publishes every day. Before using them, a script checked that each close minus the previous one matches the published change exactly (40 out of 40 match) and that the weekly totals add up too. The facts about Nvidia come from its filings with the SEC.",
+    excludedIntro: "What was left out on purpose:",
+    excluded: [
+      "That Nvidia fell about 14% on November 20: it appeared in only one minor source (stockinvest.us).",
+      "Nvidia's quarterly revenue (about $115.8 billion): it only appeared in secondary sources.",
+      "Many search results were from November 2025, a different year with nearly identical headlines. All of them were discarded.",
+    ],
+    sources: [
+      "Associated Press: daily index closes (November 12 to 27)",
+      "Nvidia SEC filing: Jensen Huang resigns (8-K, November 11)",
+      "Nvidia SEC filing: Jensen Huang reinstated (8-K, November 22)",
+      "AP: the S&P 500 enters a correction (November 20)",
+      "AP: Fed minutes point to a rate hike (November 18)",
+      "NPR: Anthropic's IPO (November 19)",
+    ],
+    disclaimer: "Informational and educational content. Not financial advice.",
+  },
+  toc: { label: "Article contents", intro: "How to read the chart" },
+  chat: {
+    launcherOpen: "Ask the analysis",
+    launcherClose: "Close",
+    panelLabel: "Chat about the analysis",
+    title: "Ask the analysis",
+    subtitle: "Answers only from the data in this article.",
+    close: "Close chat",
+    suggestionsIntro: "Try one of these or write your own:",
+    suggestions: [
+      "Why did Nvidia move the whole market?",
+      "What is a correction?",
+      "Does this affect me if I don't invest?",
+      "What was the worst day and why?",
+    ],
+    placeholder: "For example: why did Jensen Huang come back?",
+    inputLabel: "Your question about the analysis",
+    footer: "AI-generated. It can make mistakes.",
+    thinking: "Reading the analysis…",
+    retry: "Try again",
+    send: "Send question",
+    stop: "Stop response",
+    genericError: "Couldn't generate a response. Try again in a few seconds.",
+  },
+};
+
+export default en;
